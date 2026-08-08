@@ -1,0 +1,5 @@
+// Modules
+const sayHI = (name) => {
+    console.log(`Hello there ${name}`);
+}
+
